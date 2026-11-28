@@ -1,0 +1,93 @@
+POLITIQUE DE CONFIDENTIALITÉ — VERSION 0.8
+
+POLITIQUE DE CONFIDENTIALITÉ
+Générateur de mot de passe complet gratuit
+
+Dernière mise à jour : 28 novembre 2026
+
+1. Éditeur et contact
+
+Le logiciel Générateur de mot de passe complet gratuit est publié par TINANT LOIC. Pour toute question relative à cette politique ou à la confidentialité, contactez l’éditeur par le canal de support de la plateforme sur laquelle vous avez obtenu le logiciel.
+
+2. Fonctionnement et données traitées
+
+Le logiciel génère des mots de passe et des phrases secrètes directement sur votre appareil avec un générateur aléatoire cryptographique. Les choix saisis dans l’application (longueur, quantité, profils, catégories, exclusions, nombre de mots et séparateur) servent à produire le résultat demandé. Le vérificateur de politique examine le mot de passe saisi selon les règles que vous choisissez, sans consulter de service ou de base de données en ligne.
+
+Les résultats générés sont affichés temporairement en mémoire. Ils ne sont enregistrés que si vous choisissez explicitement « Enregistrer au coffre ». Le coffre facultatif se trouve dans les données locales de votre compte Windows et chiffre le fichier avec AES-256-GCM; une clé est dérivée de votre phrase maîtresse par PBKDF2-HMAC-SHA256. La phrase maîtresse n’est pas enregistrée et l’éditeur ne peut pas récupérer le coffre si vous l’oubliez. Le coffre se verrouille après cinq minutes sans activité et à la fermeture de sa fenêtre. Langue, thème, taille de fenêtre et profils sont conservés localement; les profils exportés contiennent uniquement leurs réglages, jamais de mots de passe.
+
+Le logiciel n’intègre ni publicité, ni outil d’analyse, ni suivi, ni télémétrie. L’application ne collecte pas d’identifiants, de coordonnées, de données de localisation ou de statistiques d’utilisation, et n’établit pas de connexion à un service en ligne.
+
+3. Presse-papiers
+
+Un mot de passe ou toute la série est placé dans le presse-papiers Windows uniquement si vous cliquez sur « Copier » ou « Tout copier ». Si vous activez un délai d’effacement dans Paramètres, l’application affiche un compte à rebours et vérifie à l’expiration que le texte copié n’a pas été remplacé. Elle tente de vider le presse-papiers seulement si son contenu correspond toujours à la copie et si l’application est encore ouverte. Si Windows refuse l’accès ou l’effacement, l’application affiche un avertissement; le mot de passe peut rester dans le presse-papiers. Sans délai automatique, l’application ne lit pas le presse-papiers.
+
+Le presse-papiers est géré par Windows. Selon les réglages de votre appareil, son contenu peut être accessible à d’autres applications, conservé dans l’historique du presse-papiers ou synchronisé par Windows. L’effacement automatique de l’application n’efface pas nécessairement les copies déjà ajoutées à l’historique Windows ou synchronisées. Le logiciel ne contrôle pas ces fonctions du système. Vous pouvez les gérer dans les paramètres Windows.
+
+4. Conservation et sécurité
+
+Les mots de passe générés restent affichés dans la mémoire de l’application jusqu’à sa fermeture ou jusqu’à ce que vous en génériez d’autres. Si vous copiez un mot de passe ou toute la série, le contenu copié peut rester dans le presse-papiers jusqu’à ce que vous le remplaciez, que vous l’effaciez ou que le délai automatique choisi arrive à expiration, sous réserve des fonctions Windows décrites ci-dessus. Le logiciel ne conserve aucune copie sur les serveurs de l’éditeur.
+
+L’application utilise un générateur aléatoire cryptographique pour produire les caractères et les mots. Le coffre est facultatif, local et chiffré; protégez votre appareil, choisissez une phrase maîtresse unique et gardez-en une copie sûre. La perte de cette phrase empêche l’ouverture des entrées chiffrées.
+
+5. Communication à des tiers
+
+L’éditeur ne reçoit ni ne communique les mots de passe générés ou les réglages de l’application. Aucune donnée n’est transmise à des partenaires publicitaires ou analytiques. L’application n’établit pas de connexion réseau. Les liens vers le site de l’éditeur, GitHub, le Microsoft Store et PayPal ouvrent votre navigateur uniquement si vous cliquez dessus; ces sites appliquent leurs propres politiques de confidentialité. Les fonctions de presse-papiers et, le cas échéant, d’historique ou de synchronisation relèvent de Windows et des réglages que vous avez choisis sur votre appareil.
+
+Si vous contactez l’éditeur par le canal de support de la plateforme de téléchargement, les informations que vous choisissez d’inclure dans votre message (notamment votre adresse e-mail) seront utilisées uniquement pour répondre à votre demande. Elles seront conservées pendant le temps nécessaire au traitement de celle-ci, sous réserve des obligations légales applicables. Votre fournisseur de messagerie peut également traiter ces échanges selon ses propres conditions. N’envoyez jamais de mot de passe généré dans un message d’assistance.
+
+6. Vos choix et vos droits
+
+Vous pouvez utiliser l’application sans fournir d’informations personnelles et sans créer de coffre. Vous pouvez gérer les entrées du coffre dans l’application et supprimer le fichier local pour retirer toutes ses données; aucun exemplaire ne va à l’éditeur. Les préférences et profils restent locaux. Vous gardez le contrôle du presse-papiers et de ses fonctions Windows.
+
+Pour toute demande concernant les informations que vous auriez envoyées à l’éditeur, contactez TINANT LOIC par le canal de support de la plateforme de téléchargement. Lorsque la réglementation applicable vous accorde des droits concernant ces informations, vous pouvez notamment demander leur accès, leur rectification ou leur suppression, ou déposer une réclamation auprès de l’autorité de protection des données compétente.
+
+7. Modifications de cette politique
+
+Cette politique sera mise à jour si le fonctionnement ou les pratiques de confidentialité du logiciel changent. La date de dernière mise à jour figurera en haut de cette page.
+
+--- ENGLISH ---
+
+PRIVACY POLICY
+Complete Free Password Generator
+
+Last updated: November 28, 2026
+
+1. Publisher and contact
+
+Complete Free Password Generator is published by TINANT LOIC. For questions about this policy or privacy, contact the publisher through the support channel of the platform where you obtained the software.
+
+2. How the app works and data it processes
+
+The software generates passwords and passphrases directly on your device with a cryptographic random-number generator. Your choices (length, quantity, profiles, character types, exclusions, word count, and separator) are used to create the requested result. The policy checker evaluates the password you enter against rules you select, without querying an online service or database.
+
+Generated results are shown temporarily in memory. They are stored only if you explicitly choose “Save to vault.” The optional vault is in your Windows account’s local application data and encrypts its file with AES-256-GCM; a key is derived from your master passphrase with PBKDF2-HMAC-SHA256. The master passphrase is not stored, and the publisher cannot recover the vault if you forget it. The vault locks after five minutes of inactivity and when its window closes. Language, theme, window size, and profiles are stored locally; exported profiles contain settings only, never passwords.
+
+The software contains no advertising, analytics, tracking, or telemetry. The application does not collect identifiers, contact details, location data, or usage statistics, and it does not connect to an online service.
+
+3. Clipboard
+
+A password or the whole batch is placed on the Windows clipboard only when you click “Copy” or “Copy all.” If you enable a clearing delay in Settings, the application shows a countdown and checks the clipboard only when the delay expires to confirm the text has not been replaced. It attempts to clear the clipboard only if the contents still match the text it copied and the application is still open. If Windows does not allow access or clearing, the app displays a warning; the password may remain on the clipboard. With automatic clearing disabled, the application does not read the clipboard.
+
+Windows manages the clipboard. Depending on your device settings, its contents may be available to other applications, kept in clipboard history, or synced by Windows. Automatic clearing by this application may not remove copies already added to Windows history or synced by Windows. The software does not control these operating-system features; you can manage them in Windows settings.
+
+4. Storage and security
+
+Generated passwords remain in application memory until you close the application or generate new passwords. If you copy a password or batch, the copied text may remain on the clipboard until it is replaced, cleared, or the selected timer expires, subject to the Windows features described above. The publisher keeps no copy on its servers.
+
+The application uses a cryptographic random-number generator to create characters and words. The vault is optional, local, and encrypted; protect your device, choose a unique master passphrase, and keep it somewhere safe. Losing this passphrase prevents access to the encrypted entries.
+
+5. Sharing with third parties
+
+The publisher does not receive or share generated passwords or application settings. No data is sent to advertising or analytics partners. The application does not connect to the network. Links to the publisher’s website, GitHub, Microsoft Store, and PayPal open your browser only when you click them; those sites have their own privacy policies. Clipboard functions and any Windows history or synchronization are governed by Windows and your device settings.
+
+If you contact the publisher through the support channel of the download platform, information you choose to include in your message (including your email address) will be used only to respond. It will be kept for as long as needed to handle your request, subject to applicable legal obligations. Your email provider may also process the exchange under its own terms. Never include a generated password in a support message.
+
+6. Your choices and rights
+
+You can use the application without providing personal information and without creating a vault. You can manage vault entries in the app or delete the local vault file to remove its data; no copy is sent to the publisher. Preferences and profiles stay local. You remain in control of the clipboard and Windows clipboard features.
+
+For requests about information you have sent to the publisher, contact TINANT LOIC through the download platform’s support channel. Where applicable law grants you rights over that information, you may request access, correction, or deletion, or file a complaint with the competent data-protection authority.
+
+7. Changes to this policy
+
+This policy will be updated if the software’s operation or privacy practices change. The latest update date will appear at the top of this page.

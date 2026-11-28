@@ -1,54 +1,64 @@
 # Générateur de mot de passe complet gratuit
 
-**Créez des mots de passe forts sur Windows, gratuitement et hors ligne.** Réglez la longueur et les catégories de caractères, puis générez un mot de passe ou un lot de résultats uniques.
+**Version 0.8 · Windows 10/11 · Gratuit · Français et English**
 
-![Illustration du Générateur de mot de passe complet gratuit](images/Image-couverture-Generateur-0.5.png)
+Créez des mots de passe précis ou des phrases secrètes, vérifiez vos propres règles et, si vous le choisissez, enregistrez des identifiants dans un coffre chiffré conservé sur votre PC.
 
-## Captures d’écran — version 0.7
+## Captures d’écran
 
-![Fenêtre des détails de l’estimation de force en français](images/Store-Capture-07-FR-Force.png)
+Les aperçus ci-dessous montrent l’interface et le détail de l’estimation de force de la version 0.7.
+
+![Détail de l’estimation de force en français](images/Store-Capture-07-FR-Force.png)
 
 ![Strength estimate details in English](images/Store-Capture-07-EN-Force.png)
 
-## Télécharger
+## Nouveautés de la version 0.8
 
-Téléchargez **GenerateurMotDePasseCompletGratuit_0.7.exe** depuis la [dernière version publiée sur GitHub](https://github.com/loictinant/Generateur-mot-de-passe-complet-gratuit/releases/latest). Cette version autonome inclut son environnement d’exécution Windows; aucun mot de passe n’est envoyé à un service en ligne.
-
-> L’EXE publié sur GitHub n’est pas signé par un certificat de signature de code. Windows peut afficher un avertissement SmartScreen avant le téléchargement ou le lancement. Pour installer l’application depuis le Store, consultez la [fiche Microsoft Store](https://apps.microsoft.com/detail/9p7dgl8k9zgv?hl=fr-FR&gl=FR).
-
-Consultez l’[historique complet des versions 0.1 à 0.7](HISTORIQUE-MISES-A-JOUR-0.1-A-0.7.txt).
+- **Coffre local facultatif :** les mots de passe ne sont conservés que si vous choisissez explicitement de les enregistrer. Le site et le nom d’utilisateur sont facultatifs.
+- **Chiffrement du coffre :** fichier local chiffré en AES-256-GCM, clé dérivée de la phrase maîtresse. Le coffre se verrouille après cinq minutes d’inactivité et à la fermeture de sa fenêtre. La phrase maîtresse n’est pas enregistrée et ne peut pas être récupérée.
+- **Phrases secrètes :** composez une phrase mémorisable à partir de mots générés hors ligne, avec le nombre de mots et le séparateur de votre choix.
+- **Contrôle de politique hors ligne :** définissez une longueur minimale et maximale, des catégories obligatoires et des caractères interdits. Aucun service de détection de mots de passe compromis n’est interrogé.
+- **Profils importables/exportables :** transférez vos réglages par fichier JSON. Les mots de passe ne sont jamais inclus dans ces fichiers.
+- **Accessibilité et fenêtre :** raccourcis clavier, contrôles mieux nommés pour les lecteurs d’écran et choix de taille de fenêtre.
 
 ## Fonctionnalités
 
-- **Choix précis de la composition :** choisissez la longueur et activez ou désactivez les minuscules, majuscules, chiffres et symboles.
-- **Répartition automatique :** lorsque vous changez la longueur, la répartition s’ajuste entre les catégories actives. Vous pouvez ensuite régler chaque quantité.
-- **Exclusions personnalisées :** écartez les caractères ambigus ou saisissez les caractères que vous ne voulez pas utiliser.
-- **Profils rapides et personnalisés :** utilisez les profils intégrés ou enregistrez jusqu’à 20 profils avec vos réglages favoris.
-- **Lots sans doublon :** générez jusqu’à 10 mots de passe uniques en une fois et parcourez les résultats.
-- **Force expliquée :** l’estimation affiche les caractères réellement disponibles par catégorie et explique l’effet des caractères exclus. Elle correspond à une estimation théorique de combinaisons; elle ne prédit pas un temps de déchiffrement.
-- **Effacement différé du presse-papiers :** choisissez Jamais, 15, 30 ou 60 secondes. L’application affiche le compte à rebours et ne supprime le contenu que s’il est encore identique à ce qu’elle a copié. Si Windows ou une autre application bloque l’accès, elle vous indique de vérifier le presse-papiers manuellement.
-- **Français et anglais :** choisissez la langue dans Paramètres; le choix est conservé localement.
-- **Thèmes clair et sombre :** adaptez l’apparence de l’application.
-- **Accessibilité :** aides contextuelles, noms accessibles et navigation au clavier.
-- **Interface Windows :** logo, icône, smileys en couleur, liens vers le site, GitHub, Microsoft Store et PayPal.
+- Longueur et répartition des minuscules, majuscules, chiffres et symboles réglables.
+- Catégories activables ou désactivables et caractères personnalisés à éviter.
+- Profils rapides et jusqu’à 20 profils personnalisés.
+- Lots de mots de passe sans doublon, navigation et copie.
+- Estimation théorique de force avec détails sur les catégories et les exclusions.
+- Effacement temporisé du presse-papiers, avec compte à rebours.
+- Français et anglais, thèmes clair et sombre.
+- Génération hors ligne par générateur cryptographique.
 
-## Utilisation
+### Raccourcis
 
-1. Choisissez un profil rapide ou réglez la longueur et les catégories de caractères.
-2. Si besoin, définissez la quantité et les caractères à éviter.
-3. Cliquez sur **Générer les mots de passe**.
-4. Parcourez les résultats, puis copiez un mot de passe ou l’ensemble du lot.
+- F5 ou Ctrl+G : générer un mot de passe.
+- Ctrl+P : créer une phrase secrète.
+- Ctrl+R : ouvrir le vérificateur de politique.
+- Ctrl+S : ouvrir le coffre local.
+- Ctrl+Maj+C : copier tout le lot.
+
+## Télécharger
+
+Téléchargez **GenerateurMotDePasseCompletGratuit_0.8.exe** depuis la [dernière version publiée sur GitHub](https://github.com/loictinant/Generateur-mot-de-passe-complet-gratuit/releases/latest). L’application autonome inclut son environnement d’exécution Windows. Le fichier EXE n’est pas signé par un certificat de signature de code; Windows peut afficher un avertissement SmartScreen.
+
+L’application packagée pour le Microsoft Store est disponible depuis sa [fiche Microsoft Store](https://apps.microsoft.com/detail/9p7dgl8k9zgv?hl=fr-FR&gl=FR), après validation de la soumission.
+
+Consultez l’[historique complet des versions 0.1 à 0.8](HISTORIQUE-MISES-A-JOUR-0.1-A-0.8.txt) et la [politique de confidentialité](POLITIQUE-CONFIDENTIALITE-0.8.txt).
 
 ## Confidentialité
 
-La génération est effectuée sur l’appareil. L’application ne crée pas de compte, ne conserve pas les mots de passe générés et ne les transmet pas à l’éditeur. La langue, le thème, le délai d’effacement et les profils personnalisés sont enregistrés localement dans le profil Windows. Les mots de passe copiés transitent par le presse-papiers Windows; l’historique ou la synchronisation du presse-papiers peut en conserver une copie selon les réglages de Windows. Pour l’effacement différé, l’application doit rester ouverte.
+La génération et le contrôle de règles s’effectuent localement. Aucun compte n’est requis et aucun mot de passe n’est envoyé à l’éditeur. Le coffre est facultatif : les entrées ne sont enregistrées que sur demande, dans un fichier local chiffré. L’éditeur ne détient pas la phrase maîtresse et ne peut pas récupérer les entrées si elle est perdue. Les profils exportés contiennent seulement les réglages.
+
+Le presse-papiers Windows peut conserver une copie selon ses propres réglages, y compris son historique ou sa synchronisation.
 
 ## Informations
 
-- **Nom :** Générateur de mot de passe complet gratuit
-- **Version :** 0.7
+- **Éditeur :** TINANT LOIC
+- **Version :** 0.8
 - **Système :** Windows 10 (version 19041 ou ultérieure) et Windows 11, x64
-- **Créé par :** TINANT LOIC
 - **Prix :** gratuit
 
 [Site internet](https://loic-apps.duckdns.org/) · [GitHub](https://github.com/loictinant/Generateur-mot-de-passe-complet-gratuit) · [Microsoft Store](https://apps.microsoft.com/detail/9p7dgl8k9zgv?hl=fr-FR&gl=FR) · [Faire un don](https://www.paypal.me/loic008)
